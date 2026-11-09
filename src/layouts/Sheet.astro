@@ -23,7 +23,7 @@ const url = (id: string) => (id === firstId ? '/' : `/${id}/`);
 const index = sorted.findIndex((p) => p.id === entry.id);
 const prev = index > 0 ? sorted[index - 1] : null;
 const next = index < sorted.length - 1 ? sorted[index + 1] : null;
-const tabLabel = (p) => (p.data.nav ?? p.data.title).replace(/<[^>]*>/g, '');
+const tabLabel = (p: any) => (p.data.nav ?? p.data.title).replace(/<[^>]*>/g, '');
 const diamond = `<svg width="10" height="10" viewBox="0 0 10 10"><path d="M5 0 L10 5 L5 10 L0 5 Z" fill="currentColor"/></svg>`;
 ---
 <!doctype html>
